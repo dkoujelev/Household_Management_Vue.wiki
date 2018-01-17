@@ -1,0 +1,50 @@
+## Wiki struktur - Household Managment - SCRUM2018-Team1  
+[Dokumentasjonsside [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Dokumentasjonsside)
+  * Krav
+     * [User stories/ Oversikt [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-stories--Oversikt)
+       *  [User story 1 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-1)
+       *  [User story 2 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-2)
+       *  [User story 3 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-3)
+       *  [User story 4 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-4)
+       *  [User story 5 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-5)
+       *  .
+       *  .
+       *  .
+       *  [User story N [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-N)
+     * [Domenemodell [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Domenemodell) 
+<br>
+
+
+  * Brukertester/ Modeller
+     * [Brukertest 1 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Brukertest-1)
+     * [Brukertest 2 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Brukertest-2)
+     * [Brukertest 3 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Brukertest-3)
+     * [Brukertest 4 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Brukertest-4)
+     * .
+     * .
+     * .
+     * [Brukertest N [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Modell-N)
+     * [Modell 1 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Modell-1)
+     * [Modell 2 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Modell-2)
+     * [Modell 3 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Modell-3)
+     * [Modell 4 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Modell-4)
+     * .
+     * .
+     * .
+     * [Modell N [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Modell-N)   
+<br>
+
+  * System  
+     * [Arkitektur [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Arkitektur)
+     * [Prosjektstruktur [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Prosjektstruktur)
+     * [Klassediagram [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Klassediagram)
+     * [Servertjenester [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Servertjenester)
+     * [Databasemodell [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Databasemodell)
+     * [Kildekode [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Kildekode)
+     * [Installasjon [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Installasjon)
+     * [CI og testing [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/CI-og-testing)
+     * [Sikkerhet [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Sikkerhet)
+
+evt. legg til unittesting, brukermanual??
+  
+
