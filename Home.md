@@ -11,7 +11,7 @@
        *  .
        *  .
        *  [User story N [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-N)
-     * [Domenemodell [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Domenemodell) 
+     * [Domenemodell [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Domenemodell) 
 <br>
 
 
@@ -23,7 +23,7 @@
      * .
      * .
      * .
-     * [Brukertest N [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Modell-N)
+     * [Brukertest N [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Modell-N)
      * [Modell 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Modell-1)
      * [Modell 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Modell-2)
      * [Modell 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Modell-3)
