@@ -1,1 +1,1 @@
-Legg til
+Legg til oversikt over userstories her (pdf-dokument) eller eventuelt link til Trello?
