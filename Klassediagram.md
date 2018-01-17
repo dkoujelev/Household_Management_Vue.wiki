@@ -1,0 +1,1 @@
+Legg til overordnet klassediagram for server
