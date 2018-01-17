@@ -1,7 +1,7 @@
 ## Wiki struktur - Household Managment - SCRUM2018-Team1  
 [Dokumentasjonsside [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/Dokumentasjonsside)
   * Krav
-     * [User stories/ Oversikt [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-stories--Oversikt)
+     * [User stories/ Oversikt [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-stories-Oversikt)
        *  [User story 1 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-1)
        *  [User story 2 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-2)
        *  [User story 3 [ ] ](https://github.com/Dmitryko97/Scrum_Team1/wiki/User-story-3)
