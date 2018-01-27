@@ -2,15 +2,22 @@
 [Dokumentasjonsside [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Dokumentasjonsside)
   * Krav
      * [User stories/ Oversikt [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-stories-Oversikt)
-       *  [User story 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-1)
-       *  [User story 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-2)
-       *  [User story 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-3)
-       *  [User story 4 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-4)
-       *  [User story 5 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-5)
-       *  .
-       *  .
-       *  .
-       *  [User story N [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-N)
+       *  [Sprint 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-1)
+         *  [User story 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-2)
+         *  [User story 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-3)
+         *  [User story 4 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-4)
+         *  [User story 5 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-5)
+         *  .
+         *  .
+         *  .
+       *  [Sprint 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-N)
+         *  [User story 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-2)
+         *  [User story 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-3)
+         *  [User story 4 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-4)
+         *  [User story 5 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-5)
+         *  .
+         *  .
+         *  .
      * [Domenemodell [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Domenemodell) 
 <br>
 
