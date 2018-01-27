@@ -1,24 +1,12 @@
 ## Wiki struktur - Household Managment - SCRUM2018-Team1  
 [Dokumentasjonsside [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Dokumentasjonsside)
-  * Krav
-     * [User stories/ Oversikt [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-stories-Oversikt)
-       *  [Sprint 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-1)
-         *  [User story 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-2)
-         *  [User story 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-3)
-         *  [User story 4 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-4)
-         *  [User story 5 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-5)
-         *  .
-         *  .
-         *  .
-       *  [Sprint 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-N)
-         *  [User story 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-2)
-         *  [User story 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-3)
-         *  [User story 4 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-4)
-         *  [User story 5 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-story-5)
-         *  .
-         *  .
-         *  .
-     * [Domenemodell [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Domenemodell) 
+
+  * [User stories/ Oversikt [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-stories-Oversikt)
+     *  [Sprint 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1)
+        
+     *  [Sprint 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-2)
+        
+  * [Domenemodell [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Domenemodell) 
 <br>
 
 
