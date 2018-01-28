@@ -1,1 +1,1 @@
-Legg til
+Se unit-testene for å få et innblikk i hvordan ulike klasser i koden benyttes.
