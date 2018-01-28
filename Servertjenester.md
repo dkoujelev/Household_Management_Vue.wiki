@@ -2,6 +2,7 @@ Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servert
 
 
 |Metode|path|
+|---|---|
 |GET|/rest/kollektiv/:id|
 |GET|/rest/kollektivMedNavn/:navn|
 |GET|/rest/kollektiv|
