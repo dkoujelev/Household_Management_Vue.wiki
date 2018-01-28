@@ -6,7 +6,7 @@
         
      *  [Sprint 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-2)
         
-  * [Domenemodell [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Domenemodell) 
+  * [Domenemodell [X] ](files/domain.pdf) 
 <br>
 
 
