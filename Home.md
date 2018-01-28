@@ -15,10 +15,8 @@
      * [Sprint 1 - Brukertest 1 [X] ](files/Brukertest_for_householdmanagement1-1.pdf)
      * [Sprint 1 - Brukertest 2 [X] ](files/Brukertest_for_householdmanagement1-2.pdf)
      * [Sprint 1 - Brukertest 3 [X] ](files/Brukertest_for_householdmanagement1-3.pdf)
-     * [Testplan-Sprint 2 [X] ](files/Testplan-Sprint2.pdf)
-     * [Sprint 2 - Brukertest 1 [X] ](files/Brukertest_for_householdmanagement2-1.pdf)
-     * [Sprint 2 - Brukertest 2 [X] ](files/Brukertest_for_householdmanagement2-2.pdf)
-     * [Sprint 2 - Brukertest 3 [X] ](files/Brukertest_for_householdmanagement2-3.pdf)
+     * [Rapport - Sprint 1 [X] ](files/Rapport_brukertest_Sprint1.pdf)
+
   
 <br>
 
