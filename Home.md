@@ -12,8 +12,7 @@
      * [Sprint 1 - Brukertest 1  ](files/Brukertest_for_householdmanagement1-1.pdf)
      * [Sprint 1 - Brukertest 2  ](files/Brukertest_for_householdmanagement1-2.pdf)
      * [Sprint 1 - Brukertest 3  ](files/Brukertest_for_householdmanagement1-3.pdf)
-     * [Rapport - Sprint 1 [ ] ](files/testrapport1.pdf)
-     * [test](files/Rapport_brukertest–Sprint1.pdf)
+     * [Rapport - Sprint 1 ](files/testrapport1.pdf)
      * [Mockups ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Mockups)
 
   
