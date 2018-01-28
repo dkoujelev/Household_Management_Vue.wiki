@@ -2,7 +2,10 @@ Household Management installeres ved å laste ned repo'en og kjøre en npm insta
 ```
 npm install
 ```
-Dersom dette ikke fungerer, må man installere NodeJS og npm først.
+Dersom dette ikke fungerer, må man installere NodeJS og npm først. Dersom man selv da får feil, kan man prøve følgende:
+```
+npm install -f
+```
 
 
 
