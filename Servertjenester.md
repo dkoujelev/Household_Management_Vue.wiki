@@ -1,5 +1,16 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+|Notifikasjon||
+|---|---|
+|GET|/rest/notifikasjon/:id|
+|GET|/rest/notifikasjon/:bruker_id/alle|
+|GET|/rest/notifikasjon/:bruker_id/ulest|
+|POST|/rest/notifikasjon/|
+|PUT|/rest/notifikasjon/|
+|PUT|/rest/notifikasjon/:id/les|
+|PUT|/rest/notifikasjon/:bruker_id/lesalle|
+|PUT|/rest/notifikasjondump/|
+
 |Melding||
 |---|---|
 |POST|/rest/melding|
