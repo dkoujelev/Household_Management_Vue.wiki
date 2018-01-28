@@ -2,7 +2,7 @@
 [Dokumentasjonsside [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Dokumentasjonsside)
 
   * User stories
-     * [Sprint 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1))
+     * [Sprint 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1)
      * [Sprint 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-2)        
   * [Domenemodell [X] ](files/domain.pdf) 
 <br>
