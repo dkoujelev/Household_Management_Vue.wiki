@@ -1,5 +1,17 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+|Bruker||
+|---|---|
+|GET:|/rest/bruker/:id|
+|GET:|/rest/brukerMedEpost/:epost|
+|POST:| /rest/bruker/|
+|GET:|/rest/bruker/|
+|GET:|/rest/brukerepost/:epost|
+|GET:|/rest/brukereIKollektiv/:kollektiv_id|
+|PUT:|/rest/bruker/|
+|POST:|/rest/password/|
+|PUT:|/rest/changePassword|
+
 |Kollektiv||
 |---|---|
 |GET|/rest/kollektiv/:id|
