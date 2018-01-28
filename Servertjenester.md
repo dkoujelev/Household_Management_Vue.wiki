@@ -1,5 +1,13 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+|Vare||
+|---|---|
+|POST|/rest/vare/|
+|GET|/rest/vare/:id|
+|GET|/rest/varer/:handleliste_id|
+|PUT|/rest/vare/:vare_id|
+|DEL|/rest/vare/:vare_id|
+
 |Undergruppe||
 |---|---|
 |GET|/rest/undergruppe/:id|
