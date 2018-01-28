@@ -31,7 +31,7 @@
 
   * System  
      * [Arkitektur [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Arkitektur)
-     * [Prosjektstruktur [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Prosjektstruktur)
+     * [Prosjektstruktur [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Prosjektstruktur)
      * [Klassediagram [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Klassediagram)
      * [Servertjenester [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Servertjenester)
      * [Databasemodell [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Databasemodell)
