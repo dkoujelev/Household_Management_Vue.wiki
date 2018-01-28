@@ -12,14 +12,13 @@
 
   * Brukertester/ Modeller
      * [Testplan-Sprint 1 [X] ](files/Testplan-Sprint1.pdf)
-     * [Sprint 1-Brukertest 1 [ ] ](files/Brukertest_for_householdmanagement1-1.pdf)
-     * [Brukertest 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Brukertest-2)
-     * [Brukertest 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Brukertest-3)
-     * [Brukertest 4 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Brukertest-4)
-     * .
-     * .
-     * .
-     * [Brukertest N [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Modell-N)
+     * [Sprint 1 - Brukertest 1 [X] ](files/Brukertest_for_householdmanagement1-1.pdf)
+     * [Sprint 1 - Brukertest 2 [X] ](files/Brukertest_for_householdmanagement1-2.pdf)
+     * [Sprint 1 - Brukertest 3 [X] ](files/Brukertest_for_householdmanagement1-3.pdf)
+     * [Testplan-Sprint 2 [X] ](files/Testplan-Sprint2.pdf)
+     * [Sprint 2 - Brukertest 1 [X] ](files/Brukertest_for_householdmanagement2-1.pdf)
+     * [Sprint 2 - Brukertest 2 [X] ](files/Brukertest_for_householdmanagement2-2.pdf)
+     * [Sprint 2 - Brukertest 3 [X] ](files/Brukertest_for_householdmanagement2-3.pdf)
      * [Modell 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Modell-1)
      * [Modell 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Modell-2)
      * [Modell 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Modell-3)
