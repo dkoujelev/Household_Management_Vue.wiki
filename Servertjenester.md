@@ -2,15 +2,15 @@ Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servert
 
 |Bruker||
 |---|---|
-|GET:|/rest/bruker/:id|
-|GET:|/rest/brukerMedEpost/:epost|
-|POST:| /rest/bruker/|
-|GET:|/rest/bruker/|
-|GET:|/rest/brukerepost/:epost|
-|GET:|/rest/brukereIKollektiv/:kollektiv_id|
-|PUT:|/rest/bruker/|
-|POST:|/rest/password/|
-|PUT:|/rest/changePassword|
+|GET|/rest/bruker/:id|
+|GET|/rest/brukerMedEpost/:epost|
+|POST| /rest/bruker/|
+|GET|/rest/bruker/|
+|GET|/rest/brukerepost/:epost|
+|GET|/rest/brukereIKollektiv/:kollektiv_id|
+|PUT|/rest/bruker/|
+|POST|/rest/password/|
+|PUT|/rest/changePassword|
 
 |Kollektiv||
 |---|---|
