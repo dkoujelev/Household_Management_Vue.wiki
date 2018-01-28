@@ -24,9 +24,9 @@ Coverage report havner da under en "coverage" mappe under prosjektmappa, det er 
 ## Dekningsrapport
 Her er et snapshot av siste dekningsrapport som ble kjørt 28.01.2018.
 
-Epost lot seg ikke teste da vi ville blitt nødt til å teste faktisk sending av epost.
+Epost lot seg ikke teste da vi ville blitt nødt til å teste faktisk sending av epost. Login lot seg vanskelig teste etter at vi fikk nye sikkerhetsmekanismer på plass i sprint 2.
 
-Dessverre opplevde vi at dekningsgraden på koden vår sank voldsomt i slutten av sprint 2, da det var veldig stort fokus på å bli ferdig i tide. Det var meningen at unit-testene skulle fullføres samtidig som ny backend-funksjonalitet, men valgene vi gjorde med oppsett av backend og test-runners gjorde at skriving av tester tok mange ganger lengre tid enn å legge inn ny funksjonalitet. Det var spesifikt utfordringer knyttet til bruk av javascript og asynkron kode i REST-laget som skapte problemer for oss.
+Dessverre opplevde vi generelt at dekningsgraden på koden vår sank voldsomt i slutten av sprint 2, da det var veldig stort fokus på å bli ferdig i tide. Det var meningen at unit-testene skulle fullføres samtidig som ny backend-funksjonalitet, men valgene vi gjorde med oppsett av backend og test-runners gjorde at skriving av tester tok mange ganger lengre tid enn å legge inn ny funksjonalitet. Det var spesifikt utfordringer knyttet til bruk av javascript og asynkron kode i REST-laget som skapte problemer for oss.
 
 ![](images/coverage.png)
 
