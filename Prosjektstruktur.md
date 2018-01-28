@@ -1,1 +1,1 @@
-Legg til
+![Prosjektstruktur](images/struktur.png)
