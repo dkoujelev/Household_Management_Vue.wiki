@@ -32,12 +32,12 @@
   * System  
      * [Arkitektur [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Arkitektur)
      * [Prosjektstruktur [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Prosjektstruktur)
-     * [Klassediagram [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Klassediagram)
+     * [Klassediagram [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Klassediagram)
      * [Servertjenester [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Servertjenester)
      * [Databasemodell [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Databasemodell)
      * [Kildekode [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Kildekode)
      * [Installasjon/Kjøring [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Installasjon-og-Kjøring)
-     * [CI og testing [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/CI-og-testing)
+     * [CI og testing [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/CI-og-testing)
      * [Sikkerhet [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sikkerhet)
 
 evt. legg til unittesting, brukermanual??
