@@ -1,2 +1,2 @@
 Legg til
-![](/images/layers.png)
+[[/images/layers.png|ALT TEXT]]
