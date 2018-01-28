@@ -16,5 +16,7 @@ Det npm start gjør, er å kjøre opp en lokal REST-server på port 9000, og en 
 
 
 For å klargjøre systemet for produksjon, må nettsiden først bygges:
-```npm build```
+```
+npm build
+```
 Webpack bygger da sida og legger output i dist-mappa på rota av prosjektet. Denne mappa kan kopieres til en hvilken som helst web-tjener og hostes derfra.
