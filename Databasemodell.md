@@ -1,3 +1,3 @@
-Legg til de ulike versjonene
-Versjon 1. Dato: 11.01.18
-Versjon 2. Dato: xx.xx.xx
+
+[Versjon 1 (16.01.2018)](/files/EER_v1.pdf)
+Versjon 2 (27.01.2018 FINAL)
