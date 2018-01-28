@@ -1,5 +1,7 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+OBS: Dersom du får 403 Access Denied når du forsøker å teste disse ressursene via REST-klient, er det fordi du ikke er logga inn på sida.
+
 |Vare||
 |---|---|
 |POST|/rest/vare/|
