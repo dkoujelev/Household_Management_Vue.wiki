@@ -1,2 +1,1 @@
-Legg til
-[[/images/layers.png|ALT TEXT]]
+[[/images/layers.png|Lag i applikasjonen]]
