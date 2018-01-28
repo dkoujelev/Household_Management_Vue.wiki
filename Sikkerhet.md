@@ -1,1 +1,5 @@
-Legg til
+Vår backend benytter seg av [restify](http://restify.com/), som automatisk sikrer mot SQL-injection (OWASP A1). Systemet har også innebygd escaping av html/script-tags, slik at også OWASP A3 ivaretas.
+
+Vi benytter en selvbygd middleware mellom restify og frontend som sikrer REST-ressursene fra å aksesseres av uautoriserte brukere. Systemet benytter seg av en session-cookie på klientsiden, og en session-tabell på serversiden. Dersom en bruker forsøker å aksessere REST uten en gyldig session-cookie, får han 403 Access Denied. Dersom en autentisert bruker forsøker å aksessere en REST-ressurs han ikke skal ha tilgang til, vil han også få 403 Access Denied selv om han har gyldig session på serveren.
+
+Passord hashes før de lagres i databasen, ved hjelp av bcrypt. Passord sendes i klartekst fra klient til server (dvs. hashing skjer på server). På grunn av dette forutsetter vi at det bruker HTTPS når systemet implementeres i produksjon.
