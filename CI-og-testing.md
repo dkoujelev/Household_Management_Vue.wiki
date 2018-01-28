@@ -22,8 +22,9 @@ npm run test-with-coverage
 Coverage report havner da under en "coverage" mappe under prosjektmappa, det er bare å åpne index.html i nettleseren for å se den.
 
 ## Dekningsrapport
+Her er et snapshot av siste dekningsrapport som ble kjørt 28.01.2018.
 
-SETT INN BILDE AV RAPPORT HER
+![](images/coverage.png)
 
 ## Continuous Integration
 
