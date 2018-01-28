@@ -24,6 +24,8 @@ Coverage report havner da under en "coverage" mappe under prosjektmappa, det er 
 ## Dekningsrapport
 Her er et snapshot av siste dekningsrapport som ble kjørt 28.01.2018.
 
+Dessverre opplevde vi at dekningsgraden på koden vår sank voldsomt i slutten av sprint 2, da det var veldig stort fokus på å bli ferdig i tide. Det var meningen at unit-testene skulle fullføres samtidig som ny backend-funksjonalitet, men valgene vi gjorde med oppsett av backend og test-runners gjorde at skriving av tester tok mange ganger lengre tid enn å legge inn ny funksjonalitet. Det var spesifikt utfordringer knyttet til bruk av javascript og asynkron kode i REST-laget som skapte problemer for oss.
+
 ![](images/coverage.png)
 
 ## Continuous Integration
