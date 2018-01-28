@@ -38,7 +38,7 @@
      * [Kildekode [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Kildekode)
      * [Installasjon/Kjøring [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Installasjon)
      * [CI og testing [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/CI-og-testing)
-     * [Sikkerhet [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sikkerhet)
+     * [Sikkerhet [X] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sikkerhet)
 
 evt. legg til unittesting, brukermanual??
   
