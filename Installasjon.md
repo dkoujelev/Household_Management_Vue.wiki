@@ -20,3 +20,7 @@ For å klargjøre systemet for produksjon, må nettsiden først bygges:
 npm build
 ```
 Webpack bygger da sida og legger output i dist-mappa på rota av prosjektet. Denne mappa kan kopieres til en hvilken som helst web-tjener og hostes derfra.
+For å få REST-tjenesten opp å kjøre (denne kan godt ligge på en annen maskin), kjører man:
+```
+npm run rest
+```
