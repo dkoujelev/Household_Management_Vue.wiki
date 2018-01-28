@@ -10,12 +10,12 @@ Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servert
 |---|---|
 |GET|/rest/bruker/:id|
 |GET|/rest/brukerMedEpost/:epost|
-|POST| /rest/bruker/|
 |GET|/rest/bruker/|
 |GET|/rest/brukerepost/:epost|
 |GET|/rest/brukereIKollektiv/:kollektiv_id|
-|PUT|/rest/bruker/|
 |POST|/rest/password/|
+|POST| /rest/bruker/|
+|PUT|/rest/bruker/|
 |PUT|/rest/changePassword|
 
 |Kollektiv||
@@ -27,6 +27,6 @@ Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servert
 |GET|/rest/kollektivForAdmin/:id|
 |GET|/rest/kollektiv/:bruker_id|
 |POST|/rest/kollektiv/:bruker_id|
-|PUT|/rest/kollektiv|
 |POST|/rest/meldBrukerInnIKollektiv/|
+|PUT|/rest/kollektiv|
 
