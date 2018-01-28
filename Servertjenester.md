@@ -1,5 +1,13 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+|Kostnad||
+|---|---|
+|GET|/rest/kostnad/:id|
+|GET|/rest/kostnaderForHandleliste/:id|
+|GET|/rest/kostnaderForUndergruppe/:id|
+|POST|/rest/kostnad|
+|PUT|/rest/kostnad|
+
 |Handleliste||
 |---|---|
 |GET|/rest/handleliste/:id|
