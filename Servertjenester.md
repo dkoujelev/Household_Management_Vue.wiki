@@ -1,5 +1,22 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+|Undergruppe||
+|---|---|
+|GET|/rest/undergruppe/:id|
+|POST|/rest/oppdaterMedlemsskapIUndergruppe|
+|GET|/rest/medlemmerIUndergruppe/:undergruppe_id|
+|GET|/rest/undergrupper/|
+|GET|/rest/undergrupperForKollektiv/:id|
+|GET|/rest/hovedgruppenForkollektiv/:id|
+|GET|/rest/undergrupperForBruker/:id|
+|POST|/rest/unergruppeLegggTilBruker/:undergruppe_id|
+|PUT|/rest/undergruppeFjernBruker/:undergruppe_id|
+|POST|/rest/undergruppe/:bruker_id|
+|PUT|/rest/undergruppe/|
+|DEL|/rest/undergruppe/:id|
+|GET|/rest/tilgjengeligeundergrupperforbruker/:id|
+
+
 |Statistikk||
 |---|---|
 |POST|/rest/statistikkMestKjopteVarerUndergruppe/:undergruppe_id|
