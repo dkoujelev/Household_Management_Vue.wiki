@@ -12,7 +12,7 @@
 
   * Brukertester/ Modeller
      * [Testplan-Sprint 1 [X] ](files/Testplan-Sprint1.pdf)
-     * [Sprint 1-Brukertest 1 [ ] ](files/Brukertest_for_householdmanagement_1-1.pdf)
+     * [Sprint 1-Brukertest 1 [ ] ](files/Brukertest_for_householdmanagement1-1.pdf)
      * [Brukertest 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Brukertest-2)
      * [Brukertest 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Brukertest-3)
      * [Brukertest 4 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Brukertest-4)
