@@ -6,7 +6,7 @@ Dersom dette ikke fungerer, må man installere NodeJS og npm først.
 
 
 
-Man kan enkelt kjøre systemet opp på lokal PC slik:
+Man kan enkelt kjøre det fullstendige systemet opp på lokal PC slik:
 ```
 npm start
 ```
