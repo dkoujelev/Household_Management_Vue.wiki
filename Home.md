@@ -36,7 +36,7 @@
      * [Servertjenester [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Servertjenester)
      * [Databasemodell [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Databasemodell)
      * [Kildekode [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Kildekode)
-     * [Installasjon [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Installasjon)
+     * [Installasjon/Kjøring [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Installasjon)
      * [CI og testing [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/CI-og-testing)
      * [Sikkerhet [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sikkerhet)
 
