@@ -1,7 +1,4 @@
-På bildet under vises de viktigste delene av prosjektstrukturen vår. Tre prikker indikerer at her ligger det typisk mange flere lignende filer på samme plass.
-
-![Prosjektstruktur](images/struktur.png)
-
+Koden er delt opp i backend for backend, og src for frontend. Under backend ligger også unit-testing under backend/test.
 
 | Fil/Mappe| Beskrivelse |
 | --- | --- |
@@ -14,6 +11,8 @@ På bildet under vises de viktigste delene av prosjektstrukturen vår. Tre prikk
 | backend/REST/runserver_test.js | Kjører REST opp mot test-basen |
 | backend/REST/server.js | Oppsett/konfigurasjon av restify |
 | backend/test| Alt som har med unit-testing (vi tester kun backend) |
-| |  |
-| |  |
+| backend/test/Setup.js| Felles konfigurasjon for alle unit-testene |
+| backend/test/clearDB.sql| SQL-statements som brukes til å nullstille testbasen før hver test. |
 | src | Her ligger all frontend-kode. |
+| src/router | Her ligger kode for Vue router. Router sørger for at brukeren sendes til rett side i applikasjonen |
+| src/store | Her ligger Vuex data store, en Vue-plugin som holder styr på globale data i applikasjonen|
