@@ -1,4 +1,4 @@
-##Installasjon
+## Installasjon
 Household Management installeres ved å laste ned repo'en og kjøre en npm install når man står i toppnivå-mappen for prosjektet:
 ```
 npm install
@@ -16,7 +16,7 @@ npm start
 Man kan deretter aksessere systemet ved å gå på [http://localhost:8081](http://localhost:8081)
 Det npm start gjør, er å kjøre opp en lokal REST-server på port 9000, og en lokal webpack development server på port 8081.
 
-##Bygging og kjøring av systemet i produksjon
+## Bygging og kjøring av systemet i produksjon
 
 For å klargjøre systemet for produksjon, må nettsiden først bygges:
 ```
