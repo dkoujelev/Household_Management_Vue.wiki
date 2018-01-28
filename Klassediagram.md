@@ -1,1 +1,1 @@
-Da vi har brukt ren javascript på backend, har vi ikke hatt behov for å strukturere koden i egne klasser. Vi har derimot brukt NodeJS-moduler for å modularisere koden vår.
+Da vi har brukt ren javascript på backend, har vi ikke hatt behov for å strukturere koden i egne klasser. Vi har derimot brukt NodeJS-moduler for å modularisere koden vår. Disse modulene beskrive under prosjektstruktur.
