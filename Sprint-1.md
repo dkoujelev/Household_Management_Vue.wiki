@@ -1,4 +1,3 @@
-Mål:
  * Som bruker ønsker jeg å registrere meg på siden, slik at jeg kan bruke systemet.
  * Som bruker ønsker jeg å opprette et kollektiv, slik at visst mitt kollektiv ikke er i systemet, kan jeg legge det til.
  * Som administrator ønsker jeg å Invitere andre personer til kollektivet, slik at de andre i kollektivet mitt kan være med. 
