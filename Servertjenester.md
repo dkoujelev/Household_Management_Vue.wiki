@@ -1,5 +1,14 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+|Melding||
+|---|---|
+|POST|/rest/melding|
+|GET|/rest/melding/sendt/bruker/:bruker_id|
+|GET|/rest/melding/motta/bruker/:bruker_id|
+|GET|/rest/melding/motta/kollektiv/:kollektiv_id|
+|GET|/rest/melding/motta/brukerAlle/:bruker_id|
+|DEL|/rest/melding/:melding_id|
+
 |Gjoremal||
 |---|---|
 |GET|/rest/gjoremal/:id|
