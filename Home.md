@@ -2,8 +2,10 @@
 [Dokumentasjonsside [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Dokumentasjonsside)
 
   * [User stories/ Oversikt [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/User-stories-Oversikt)
-     *  [Sprint 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1)
-        
+     * [Sprint 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1)
+        *   [user story 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/user-story-1)
+        *  [user story 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/user-story-1)
+     *   [user story 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/user-story-1)
      *  [Sprint 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-2)
         
   * [Domenemodell [X] ](files/domain.pdf) 
