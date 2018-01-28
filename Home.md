@@ -2,7 +2,7 @@
 [Dokumentasjonsside [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Dokumentasjonsside)
 
   * User stories
-     * Sprint 1
+     * [Sprint 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1)
         * [user story 1 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1/user-story-1)
         * [user story 2 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1/user-story-2)
         * [user story 3 [ ] ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1/user-story-3)
