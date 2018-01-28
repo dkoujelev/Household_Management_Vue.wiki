@@ -6,7 +6,7 @@ Det som testes er alt av REST-ressurser på backend, og kun det. På grunn av ny
 
 Testene er satt opp til å kjøre ved hjelp av Mocha og Chai. Mocha er satt opp til å starte opp en test-versjon av REST-serveren vår som kjører på port 9001 på localhost. Test-versjon av REST er satt opp til å kjøre opp mot en test SQL-database. Denne databasen nullstilles før hver test kjøres av Mocha.
 
-Vi tester typisk ved å legge inn ressurser, manipulere dem, hente dem ut, og sjekke at det vi får ut fra SQL gir mening.
+Vi tester typisk ved å legge inn ressurser, manipulere dem, hente dem ut, og sjekke at det vi får ut fra REST gir mening.
 
 ## Hvordan kjører man testene?
 
