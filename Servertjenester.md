@@ -1,5 +1,17 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+|Innmelding||
+|---|---|
+|GET|/rest/innmelding|
+|GET|/rest/soknaderForKollektiv/:id|
+|GET|/rest/innmeldingerForKollektiv/:id|
+|GET|/rest/invitasjonerForKollektiv/:id|
+|GET|/rest/innmemlding/:kollektiv_id|
+|POST|/rest/innmelding|
+|PUT|/rest/innmelding|
+|GET|/rest/invitasjon/:kollektiv_id|
+
+
 |Gjoremalsliste||
 |---|---|
 |GET|/rest/gjoremalsliste/:id|
