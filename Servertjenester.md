@@ -1,5 +1,16 @@
 Det ble ikke tid i prosjektet til å generere enhetlig dokumentasjon for servertjenestene. Her vises en oversikt over alle servertjenester via REST API. For mer informasjon om den enkelte tjeneste, les kommentaren i ressurs-filen under backend/REST/resources/.
 
+|Gjeld||
+|---|---|
+|POST|/rest/gjeld|
+|GET|/rest/gjeld|
+|GET|/rest/gjeld/:gjeld_id|
+|GET|/rest/gjeldBrukerErSkyldig/:id|
+|GET|/rest/gjeldBrukerkreverInn/:id|
+|POST|/rest/gjeldSpesifisert|
+|POST|/rest/settGjeldSomBetalt/:id|
+|POST|/rest/settFlereGjeldSomBetalt|
+
 |Innmelding||
 |---|---|
 |GET|/rest/innmelding|
