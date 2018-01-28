@@ -1,5 +1,4 @@
 ## Wiki struktur - Household Managment - SCRUM2018-Team1  
-[Dokumentasjonsside ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Dokumentasjonsside)
 
   * User stories
      * [Sprint 1 ](https://github.com/Dmitryko97/Household_Management_Vue/wiki/Sprint-1)
