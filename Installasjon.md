@@ -4,6 +4,8 @@ npm install
 ```
 Dersom dette ikke fungerer, må man installere NodeJS og npm først.
 
+
+
 Man kan enkelt kjøre systemet opp på lokal PC slik:
 ```
 npm start
@@ -11,5 +13,8 @@ npm start
 Man kan deretter aksessere systemet ved å gå på [http://localhost:8081](http://localhost:8081)
 Det npm start gjør, er å kjøre opp en lokal REST-server på port 9000, og en lokal webpack development server på port 8081.
 
+
+
 For å klargjøre systemet for produksjon, må nettsiden først bygges:
 ```npm build```
+Webpack bygger da sida og legger output i dist-mappa på rota av prosjektet. Denne mappa kan kopieres til en hvilken som helst web-tjener og hostes derfra.
