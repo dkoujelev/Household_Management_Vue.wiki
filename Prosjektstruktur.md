@@ -17,3 +17,4 @@ Koden er delt opp i backend for backend, og src for frontend. Under backend ligg
 | src/router | Her ligger kode for Vue router. Router sørger for at brukeren sendes til rett side i applikasjonen |
 | src/store | Her ligger Vuex data store, en Vue-plugin som holder styr på globale data i applikasjonen|
 |src/components | Her ligger Vue-komponentene. Det er typisk en komponent per side i applikasjonen, men noen plasser legges komponenter inn i andre komponenter.|
+|src/Dashboard.vue|Dette er toppnivå-Vue-komponenten i applikasjonen vår. Denne inneholder alle andre komponenter|
